@@ -1,10 +1,10 @@
-# Hi, I'm Manuela Conrad👋
+# Hi, I'm Manuela 👋
 
-Medical student building at the intersection of health, data, and communication.
+**Medical student building at the intersection of health, data, and communication.**
 
 I’m interested in using medicine, data science, and digital health to explore real-world healthcare challenges and create evidence-based, accessible health solutions.
 
-## Areas of interest
+## Interests
 - Health Data Science
 - Digital Health
 - Public Health Analytics
@@ -12,24 +12,23 @@ I’m interested in using medicine, data science, and digital health to explore 
 - Health Communication
 - Health Education
 
-## What I’ve been working on
-- Predictive modeling using real-world health data
-- Public health analysis with Brazilian healthcare datasets
-- Projects involving clinical research, policy evaluation, and healthcare demand forecasting
-- Exploring ways to combine data, technology, and communication in health
+## Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-## Tech stack
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib / Seaborn
-- Jupyter Notebook
+## Current Focus
+- Building healthcare projects with Python
+- Exploring public health datasets and predictive models
+- Expanding my work in digital health and health communication
+- Combining data, technology, and communication to improve health understanding
 
-## Current focus
-- Building projects in health data science
-- Expanding my knowledge in digital health and health communication
-- Exploring how technology can improve health education and access to information
+## Featured Topics
+- Depression and fall-risk prediction with ELSI-Brazil data
+- DATASUS-based public health policy analysis
+- Hospital admission demand forecasting
 
 ## Connect with me
 - [LinkedIn](www.linkedin.com/in/manuela-andrea-conrad-de-frança-568935338)
