@@ -1,12 +1,35 @@
-# Hi, I'm Manuela Conrad 👋
-## 🩺 Medical Student | 🧬 Health Data Scientist | 🐍 Python Developer
+# Hi, I'm Manuela Conrad👋
 
-I am a medical student bridging the gap between clinical practice and computational intelligence. I specialize in using Python and Machine Learning to identify patterns in public health data and optimize patient outcomes.
+Medical student building at the intersection of health, data, and communication.
 
-🔬 Current Research: Spatial analysis of Colorectal Cancer outcomes and staging in the Brazilian Public Health System (SUS).
+I’m interested in using medicine, data science, and digital health to explore real-world healthcare challenges and create evidence-based, accessible health solutions.
 
-🛠 Tech Stack: Python (Pandas, NumPy, Matplotlib, Scikit-learn), SQL, and Biostatistics.
+## Areas of interest
+- Health Data Science
+- Digital Health
+- Public Health Analytics
+- Machine Learning in Healthcare
+- Health Communication
+- Health Education
 
-🎓 Education: Medical Degree (in progress) | 9.4/10 Rank in Biostatistics.
+## What I’ve been working on
+- Predictive modeling using real-world health data
+- Public health analysis with Brazilian healthcare datasets
+- Projects involving clinical research, policy evaluation, and healthcare demand forecasting
+- Exploring ways to combine data, technology, and communication in health
 
-💡 Interests: Digital Health, MedTech, and Evidence-Based Medicine.
+## Tech stack
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib / Seaborn
+- Jupyter Notebook
+
+## Current focus
+- Building projects in health data science
+- Expanding my knowledge in digital health and health communication
+- Exploring how technology can improve health education and access to information
+
+## Connect with me
+- [LinkedIn](www.linkedin.com/in/manuela-andrea-conrad-de-frança-568935338)
